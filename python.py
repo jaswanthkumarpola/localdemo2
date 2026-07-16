@@ -1,1 +1,1 @@
- mnbhjvgcfxdgc
+print("Hi")
